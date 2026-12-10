@@ -623,7 +623,7 @@
       face.textContent=faces[i];
       face.classList.remove('bump');void face.offsetWidth;face.classList.add('bump');
     }
-    mt.textContent='настроение: на максимуме ✓';
+    mt.textContent='Надеюсь утро у тебя доброе, ну как минмум я его таким сделал)';
     const [x,y]=center(face);burst(x,y,['💖','✨','🌸','🎀'],12);
     await sleep(500);
   }
@@ -690,7 +690,7 @@
       {label:'Smoke BBQ',emoji:'🍖',sub:'техасский BBQ: брискет и копчёное мясо',msg:'Smoke BBQ',short:'Smoke BBQ'},
       {label:'хищник стейкс&бургерс',emoji:'🍔',sub:'стейки и мясо на гриле + бар',msg:'хищник',short:'хищник'},
       {label:'Frank by basta',emoji:'🎵',sub:'based ребра и стейки',msg:'Frank',short:'Frank'},
-      {label:'По чесноку',emoji:'🧄',sub:'рестик но с выьбором стейков и уникальным ценообразрванием',msg:'По чесноку',short:'По чесноку'},
+      {label:'По чесноку',emoji:'🧄',sub:'рестик но с выбором стейков и уникальным ценообразрванием',msg:'По чесноку',short:'По чесноку'},
       {label:'Мой вариант',emoji:'✨',sub:'выбери сама: любое место или кухня',custom:true}
     ]);
     if(d.custom){
@@ -733,7 +733,7 @@
       const seq=S.order==='prog'
         ? `сначала ${prog}, потом ужин: ${dinner}`
         : `сначала ужин: ${dinner}, потом ${prog}`;
-      const msg=`Да, хочу второе свидание 💖 Я выбрала: ${seq}. ${dateLong.format(fromIso(S.date))}, в ${S.time}.${S.place?` Встречаемся: ${S.place}.`:''} Настроение под контролем, а если что, виноват ты 😌`;
+      const msg=`Да, хочу второе свидание 💖 Я выбрала: ${seq}. ${dateLong.format(fromIso(S.date))}, в ${S.time}.${S.place?` Встречаемся: ${S.place}.`:''}`;
       try{navigator.clipboard&&navigator.clipboard.writeText(msg)}catch(err){}
       cta.querySelector('.hint').textContent='Открываю Telegram… 💌';
       buzz([20,40,20]);
