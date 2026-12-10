@@ -319,7 +319,7 @@
   <div class="music-player" aria-label="Музыкальный плеер">
     <div class="music-head">
       <div class="music-icon" aria-hidden="true">♫</div>
-      <div class="music-meta"><b id="trackTitle">Трек 1</b><small>музыка для нашего вечера</small></div>
+      <div class="music-meta"><b id="trackTitle">В голове</b><small>Чуть чуть музыки. Одна в голове играла, другая - мем</small></div>
     </div>
     <div class="music-controls" role="group" aria-label="Управление музыкой">
       <button class="skip" id="prevTrack" type="button" aria-label="Предыдущий трек" title="Предыдущий трек">⏮</button>
@@ -358,7 +358,7 @@
   $('#notif').addEventListener('click',toChat);
   $('#notif').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' ')toChat()});
   const music=$('#music');
-  const tracks=[{src:'music.mp3',title:'Трек 1'},{src:'music2.mp3',title:'Трек 2'}];
+  const tracks=[{src:'music.mp3',title:'В голове'},{src:'music2.mp3',title:'Не мог не добавить'}];
   let currentTrack=0;
   const playButton=$('#playToggle');
   const updatePlayer=()=>{
